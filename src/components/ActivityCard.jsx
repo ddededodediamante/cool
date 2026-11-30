@@ -25,9 +25,11 @@ export default function ActivityCard() {
       <div className="activity-card">
         <div className="username">
           <img src="/icons/ddededodediamante.png" className="pfp" />
-          <h2>ddededodediamante</h2>
+          <div className="activity-text">
+            <h2>ddededodediamante</h2>
+            <p>{data?.success !== false ? "Loading..." : "Failed to load"}</p>
+          </div>
         </div>
-        {data?.success !== false && <p>Loading...</p>}
       </div>
     );
 
@@ -35,14 +37,17 @@ export default function ActivityCard() {
     <div className="activity-card">
       <div className="username">
         <img src="/icons/ddededodediamante.png" className="pfp" />
-        <h2>{data.discord_user.username}</h2>
+        <div className="activity-text">
+          <h2>{data.discord_user.username}</h2>
+          {data.discord_status !== "offline" && <p>Currently online</p>}
+        </div>
       </div>
       {data.activities
         .filter((i) => i.id !== "custom")
         .map((i) => (
           <div className="activity-info">
             <img src={getActivityImage(i)} />
-            <div className="text">
+            <div className="activity-text">
               <h3>{i.name ?? "Doing something"}</h3>
               {i.details && <p>{i.details}</p>}
               {i.state && <p>{i.state}</p>}
