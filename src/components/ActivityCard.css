@@ -1,0 +1,44 @@
+.activity-card,
+.activity-card * {
+  gap: inherit;
+  align-items: center;
+  justify-content: center;
+}
+
+.activity-card {
+  display: flex;
+  flex-direction: column;
+
+  .username {
+    display: flex;
+    flex-direction: row;
+
+    img {
+      border-radius: 50%;
+      width: 7rem;
+      will-change: scale;
+      transition: scale 0.2s ease;
+
+      &:hover {
+        scale: 1.05;
+      }
+    }
+  }
+
+  .activity-info {
+    display: flex;
+    flex-direction: row;
+
+    img {
+      border-radius: 25%;
+      width: 4rem;
+    }
+
+    .text {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+      align-items: start;
+    }
+  }
+}

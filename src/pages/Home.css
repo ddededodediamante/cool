@@ -77,17 +77,6 @@
   height: 100%;
 }
 
-.pfp {
-  border-radius: 50%;
-  width: 13rem;
-  will-change: scale;
-  transition: scale 0.2s ease;
-}
-
-.pfp:hover {
-  scale: 1.03;
-}
-
 #webring {
   display: flex;
   flex-direction: row;

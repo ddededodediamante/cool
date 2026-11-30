@@ -7,6 +7,7 @@ import {
   likedItems
 } from "../config/stuff.json";
 import "./Home.css";
+import ActivityCard from "../components/ActivityCard";
 
 export default function Home() {
   const [skillsTab, setSkillsTab] = useState("programming");
@@ -17,16 +18,8 @@ export default function Home() {
 
       <div className="content">
         <div className="info">
-          <img src="/icons/ddededodediamante.png" className="pfp" />
-          <h2>
-            ddededodediamante
-            <img
-              style={{ height: "1em" }}
-              src="/icons/argentina.svg"
-              alt="from Argentina"
-              title="Argentina"
-            />
-          </h2>
+          <ActivityCard />
+          
           <div id="buttonHolder" className="hidden">
             {socials.map((item, index) => (
               <a
