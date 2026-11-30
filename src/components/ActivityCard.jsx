@@ -17,6 +17,17 @@ function getActivityImage(activity, size = "large") {
   return `https://cdn.discordapp.com/app-assets/${activity.application_id}/${asset}.png`;
 }
 
+/** @param {React.MouseEvent<HTMLImageElement, MouseEvent>} e */
+function spinOnClick(e) {
+  const target = e.currentTarget;
+  if (!target || target.classList.contains("spin")) return;
+
+  target.classList.add("spin");
+  setTimeout(() => {
+    target.classList.remove("spin");
+  }, 2000);
+}
+
 export default function ActivityCard() {
   const data = useApp()?.data;
 
@@ -24,7 +35,11 @@ export default function ActivityCard() {
     return (
       <div className="activity-card">
         <div className="username">
-          <img src="/icons/ddededodediamante.png" className="pfp" />
+          <img
+            src="/icons/ddededodediamante.png"
+            className="pfp"
+            onClick={spinOnClick}
+          />
           <div className="activity-text">
             <h2>ddededodediamante</h2>
             <p>{data?.success !== false ? "Loading..." : "Failed to load"}</p>
@@ -36,7 +51,11 @@ export default function ActivityCard() {
   return (
     <div className="activity-card">
       <div className="username">
-        <img src="/icons/ddededodediamante.png" className="pfp" />
+        <img
+          src="/icons/ddededodediamante.png"
+          className="pfp"
+          onClick={spinOnClick}
+        />
         <div className="activity-text">
           <h2>{data.discord_user.username}</h2>
           {data.discord_status !== "offline" && <p>Currently online</p>}
