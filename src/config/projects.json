@@ -4,7 +4,7 @@
     "icon": "/icons/rarry.svg",
     "name": "Rarry",
     "color": "#3B82F6",
-    "description": "Rarry is a web-based platform that allows to create games or projects using visual block-coding, powered by Blockly."
+    "description": "Rarry is a web-based platform that allows people to create games or projects using visual block-coding, powered by Blockly."
   },
   {
     "url": "https://nitrobolt.org/",
@@ -30,7 +30,8 @@
     "url": "https://bbtgmoiatfi.vercel.app",
     "icon": "/icons/bbtgmoiatfi.png",
     "name": "BBTGMOIATFI",
-    "color": "#3B82F6"
+    "color": "#3B82F6",
+    "description": "A physics-based incremental revolving around bouncy balls with many fun upgrades. Earn points from every bounce, buy upgrades, earn more points, prestige, and so on."
   },
   {
     "url": "https://dde-sim-threed.vercel.app/",
@@ -43,6 +44,13 @@
     "icon": "/icons/ddesimv2.png",
     "name": "dde Simulator V2",
     "color": "#EB459F"
+  },
+  {
+    "url": "https://github.com/ddededodediamante/dot_dodge/releases",
+    "icon": "/icons/dotdodge.png",
+    "name": "Dot Dodge",
+    "color": "#444a66",
+    "description": "A game where you dodge evil space dots that want to hurt you while you're collecting resources."
   },
   {
     "url": "https://scratch.mit.edu/projects/719474163",
