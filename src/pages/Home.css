@@ -30,8 +30,8 @@
   flex-direction: column;
   flex-wrap: nowrap;
   place-items: center;
-  flex: 1 1 17rem;
-  min-width: 17rem;
+  flex: 1 1 28rem;
+  min-width: 28rem;
   max-width: 100%;
   max-height: 500px;
   background-color: var(--surface-primary);

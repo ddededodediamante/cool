@@ -19,7 +19,7 @@ export default function Home() {
       <div className="content">
         <div className="info">
           <ActivityCard />
-          
+
           <div id="buttonHolder" className="hidden">
             {socials.map((item, index) => (
               <a
@@ -151,8 +151,15 @@ export default function Home() {
             chat.
           </p>
           <p>
-            Outside of coding, I'm a big fan of platformers, incrementals and multiplayer games,
-            they're a part of why I got into game dev in the first place.
+            Outside of coding, I'm a big fan of platformers, incrementals and
+            multiplayer games, they're a part of why I got into game dev in the
+            first place.
+          </p>
+          <p>
+            {`It is currently ${new Date().toLocaleTimeString("en-US", {
+              hour: "2-digit",
+              minute: "2-digit"
+            })} in my local time.`}
           </p>
         </div>
       </div>
