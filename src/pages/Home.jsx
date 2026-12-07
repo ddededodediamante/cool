@@ -78,7 +78,15 @@ export default function Home() {
                 >
                   <img
                     alt={item}
+                    title={item}
                     src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${item}/${item}-original.svg`}
+                    onClick={(e) =>
+                      animationOnClick(
+                        e,
+                        "rotate-" + (index % 2 === 0 ? "left" : "right"),
+                        "swoosh.mp3"
+                      )
+                    }
                   />
                 </span>
               ))}
