@@ -28,7 +28,9 @@ export default function ActivityCard() {
           <img
             src="/icons/ddededodediamante.png"
             className="pfp"
-            onClick={(e) => animationOnClick(e)}
+            onClick={(e) =>
+              animationOnClick(e, "spin", "ddededodediamante.mp3")
+            }
           />
           <div className="activity-text">
             <h2>ddededodediamante</h2>
@@ -44,7 +46,7 @@ export default function ActivityCard() {
         <img
           src="/icons/ddededodediamante.png"
           className="pfp"
-          onClick={e => animationOnClick(e)}
+          onClick={(e) => animationOnClick(e, "spin", "ddededodediamante.mp3")}
         />
         <div className="activity-text">
           <h2>{data.discord_user.username}</h2>

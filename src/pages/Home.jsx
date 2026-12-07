@@ -141,9 +141,21 @@ export default function Home() {
       <div className="content">
         <div className="info">
           <h2>
-            <img src="/pictures/rotating.gif" height={60} loading="lazy" onClick={e => animationOnClick(e)} />
+            <img
+              src="/pictures/rotating.gif"
+              height={60}
+              onClick={(e) =>
+                animationOnClick(e, "spin", "ddededodediamante.mp3")
+              }
+            />
             About Me
-            <img src="/pictures/rotating.gif" height={60} loading="lazy" onClick={e => animationOnClick(e)} />
+            <img
+              src="/pictures/rotating.gif"
+              height={60}
+              onClick={(e) =>
+                animationOnClick(e, "spin", "ddededodediamante.mp3")
+              }
+            />
           </h2>
           <p>
             Hey there! I'm just a guy that is a developer from Argentina 🇦🇷 that
