@@ -42,16 +42,3 @@
   gap: 0.1rem;
   align-items: start;
 }
-
-@keyframes spin {
-  0% {
-    transform: rotateY(0deg);
-  }
-  100% {
-    transform: rotateY(360deg);
-  }
-}
-
-.spin {
-  animation: spin 2s forwards ease;
-}

@@ -1,3 +1,4 @@
+import animationOnClick from "../lib/animationOnClick";
 import { useApp } from "../main";
 import "./ActivityCard.css";
 
@@ -17,17 +18,6 @@ function getActivityImage(activity, size = "large") {
   return `https://cdn.discordapp.com/app-assets/${activity.application_id}/${asset}.png`;
 }
 
-/** @param {React.MouseEvent<HTMLImageElement, MouseEvent>} e */
-function spinOnClick(e) {
-  const target = e.currentTarget;
-  if (!target || target.classList.contains("spin")) return;
-
-  target.classList.add("spin");
-  setTimeout(() => {
-    target.classList.remove("spin");
-  }, 2000);
-}
-
 export default function ActivityCard() {
   const data = useApp()?.data;
 
@@ -38,7 +28,7 @@ export default function ActivityCard() {
           <img
             src="/icons/ddededodediamante.png"
             className="pfp"
-            onClick={spinOnClick}
+            onClick={(e) => animationOnClick(e)}
           />
           <div className="activity-text">
             <h2>ddededodediamante</h2>
@@ -54,7 +44,7 @@ export default function ActivityCard() {
         <img
           src="/icons/ddededodediamante.png"
           className="pfp"
-          onClick={spinOnClick}
+          onClick={e => animationOnClick(e)}
         />
         <div className="activity-text">
           <h2>{data.discord_user.username}</h2>

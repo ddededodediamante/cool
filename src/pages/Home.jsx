@@ -8,6 +8,7 @@ import {
 } from "../config/stuff.json";
 import "./Home.css";
 import ActivityCard from "../components/ActivityCard";
+import animationOnClick from "../lib/animationOnClick";
 
 export default function Home() {
   const [skillsTab, setSkillsTab] = useState("programming");
@@ -139,7 +140,11 @@ export default function Home() {
 
       <div className="content">
         <div className="info">
-          <h2>About Me</h2>
+          <h2>
+            <img src="/pictures/rotating.gif" height={60} loading="lazy" onClick={e => animationOnClick(e)} />
+            About Me
+            <img src="/pictures/rotating.gif" height={60} loading="lazy" onClick={e => animationOnClick(e)} />
+          </h2>
           <p>
             Hey there! I'm just a guy that is a developer from Argentina 🇦🇷 that
             likes building websites, games, and Discord bots. I speak Spanish
@@ -171,7 +176,7 @@ export default function Home() {
         <a href="https://steve0greatness.github.io/webring">
           <img
             src="https://steve0greatness.github.io/webring/logo-dark-500.webp"
-            height="40"
+            height={40}
           />
         </a>
         <a href="https://steve0greatness.github.io/webring/sites/ddededodediamante/next.xhtml">
